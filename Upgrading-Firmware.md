@@ -14,12 +14,12 @@ Downloads for the hex files to flash are available on the [releases page.](https
 
 # Mac
 
-sgr1ff1n (Shane) commented in issue 11 that upgrading worked on their Mac as per normal:
+sgr1ff1n (Shane) commented in [issue 11](https://github.com/Ralim/ts100/issues/11) that upgrading worked on their Mac as per normal:
 
 > I just wanted to say that I was able to update the firmware on my ts100 from the stock version to 1.08 found in this repository using my Mac. I simply followed the same steps however through Finder. I have a MacBook Pro (13-inch, Mid 2012) running Sierra 10.12.4 (16E195).
 # Linux
 
-Balrog-kun contributed a note in issue 11 to note that the following method allowed them to upgrade the firmware under Linux.
+Balrog-kun contributed a note in [issue 11](https://github.com/Ralim/ts100/issues/11) to note that the following method allowed them to upgrade the firmware under Linux.
 
 > Also, I've just updated to 1.08 from Linux but it wasn't automatic. Just copying the file to the automounted volume would cause the file to be renamed TS100.NOT and TS100.ERR if I tried it from the command line.
 

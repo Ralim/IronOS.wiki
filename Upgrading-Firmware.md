@@ -1,8 +1,10 @@
+Downloads for the hex files to flash are available on the [releases page.](https://github.com/Ralim/ts100/releases)
+If you run into issues with flashing the firmware this is usually down to issues in the DFU bootloader that comes on the iron. As this is closed source, there is nothing I can do to try and fix these issues.
+
 # Windows
 
 Upgrading on Windows works following the published Miniware guide.
-
-Downloads for the hex files to flash are available on the [releases page.](https://github.com/Ralim/ts100/releases)
+Please note that you need to use the windows explorer for file copying. Using Terracopy, or other explorer replacements will make it fail.
 
 1. Hold the button closest to the tip, and plug in the USB to the computer.
 2. The unit will appear as a USB drive.

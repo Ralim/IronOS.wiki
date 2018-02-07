@@ -52,4 +52,4 @@ rmdir /tmp/mntdfu
 Device will reboot and automount will rerun if not disabled.
 Check the extension of your firmware, it should be `.RDY` now.
 
-@awigen has also contributed a script [flash_ts100_linux.sh](https://github.com/Ralim/ts100/blob/master/flash/flash_ts100_linux.sh) you may try.
+@awigen has also contributed a script [flash_ts100_linux.sh](https://raw.githubusercontent.com/Ralim/ts100/master/Flashing/flash_ts100_linux.sh) you may try.

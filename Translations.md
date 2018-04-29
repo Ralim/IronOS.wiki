@@ -30,3 +30,4 @@ To edit this you can :
 * [English] Ralim
 * [Finnish] JohnEdwa, mikko70
 * [Italian] federck
+* [Russian] freetushkan 

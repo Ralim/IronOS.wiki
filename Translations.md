@@ -31,3 +31,4 @@ To edit this you can :
 * [Finnish] JohnEdwa, mikko70
 * [Italian] federck
 * [Russian] freetushkan 
+* [Swedish] piksel

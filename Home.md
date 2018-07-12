@@ -13,6 +13,3 @@ The firmware is considered stable, and should be great for everyday use (Lots of
 
 Always more than open to ideas and pull requests to add features / improve things.
 
-## Where to buy
-
-The TS100 is these days available for a staggering $39. Get it here http://bit.ly/2f7lJUY

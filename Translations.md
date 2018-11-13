@@ -16,7 +16,6 @@ To perform this you can :
 
 ## Updating an existing language
 
-
 In the firmware there is the `Translations.cpp` file which stores all the available translations.
 This is available [here](https://github.com/Ralim/ts100/blob/master/workspace/TS100/src/Translation.cpp).
 
@@ -31,4 +30,5 @@ To edit this you can :
 * [Finnish] JohnEdwa, mikko70
 * [Italian] federck
 * [Russian] freetushkan 
+* [Serbian] vomindoraan
 * [Swedish] piksel

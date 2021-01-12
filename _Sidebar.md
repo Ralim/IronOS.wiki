@@ -5,14 +5,14 @@ Soldering Irons
 * * [Firmware](TS100-Firmware)
 
 
-* [TS80P](https://github.com/Ralim/IronOS/wiki/TS80P)
-* * [Firmware](https://github.com/Ralim/IronOS/wiki/TS80P-Firmware)
-* * [Power Sources](https://github.com/Ralim/IronOS/wiki/TS80P-Power-Sources)
+* [TS80P](TS80P)
+* * [Firmware](TS80P-Firmware)
+* * [Power Sources](TS80P-Power-Sources)
 
 
-* [TS80](https://github.com/Ralim/IronOS/wiki/TS80)
-* * [Firmware](https://github.com/Ralim/IronOS/wiki/TS80-Firmware)
-* * [Power Sources](https://github.com/Ralim/IronOS/wiki/TS80-Power-Sources)
+* [TS80](TS80)
+* * [Firmware](TS80-Firmware)
+* * [Power Sources](TS80-Power-Sources)
 
-* [Pinecil](https://github.com/Ralim/IronOS/wiki/Pinecil)
-* * [Firmware](https://github.com/Ralim/IronOS/wiki/Pinecil-Firmware)
+* [Pinecil](Pinecil)
+* * [Firmware](Pinecil-Firmware)

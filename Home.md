@@ -12,7 +12,7 @@ Always more than open to ideas and pull requests to add features / improve thing
 # Differences at a glance
 
 
-| Feature | [TS100](TS100) | [TS80](TS80) | [TS80p](TS80p)| [Pincil](Pincil) |
+| Feature | [TS100](TS100) | [TS80](TS80) | [TS80p](TS80p)| [Pinecil](Pinecil) |
 |---------|-------|------|-------|--------|
 | LiPo    | ✅     |      |       |    ?    |
 | QC 3.0  |       | ✅    | ✅     |   ?     |

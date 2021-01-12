@@ -9,6 +9,8 @@ The firmware is considered stable, and should be great for everyday use (Lots of
 
 Always more than open to ideas and pull requests to add features / improve things.
 
+# Differences at a glance
+
 
 | Feature | TS100 | TS80 | TS80P | Pincil |
 |---------|-------|------|-------|--------|

@@ -5,12 +5,12 @@ Soldering Irons
 
 * [TS80P](https://github.com/Ralim/IronOS/wiki/TS80P)
 * * [Firmware](https://github.com/Ralim/IronOS/wiki/TS80P-Firmware)
-* * [Power Bank](https://github.com/Ralim/IronOS/wiki/Power-Bank)
+* * [Power Sources](https://github.com/Ralim/IronOS/wiki/TS80P-Power-Sources)
 
 
 * [TS80](https://github.com/Ralim/IronOS/wiki/TS80)
 * * [Firmware](https://github.com/Ralim/IronOS/wiki/TS80-Firmware)
-
+* * [Power Sources](https://github.com/Ralim/IronOS/wiki/TS80-Power-Sources)
 
 * [Pinecil](https://github.com/Ralim/IronOS/wiki/Pinecil)
 * * [Firmware](https://github.com/Ralim/IronOS/wiki/Pinecil-Firmware)

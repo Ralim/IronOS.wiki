@@ -1,7 +1,3 @@
-# ts100 Soldering Iron
-
-This neat soldering iron can run from 9-25V DC, and provides a power range that is determined by the input voltage. Voltages below 12V don't overly work well for any substantial mass.
-
 ## Why new software for a soldering iron
 The original software for the iron worked really well, except that if you wanted to change most of the settings you had to connect it to a computer via USB and edit a text document.(This has been changed in the new 2.17 firmware)
 

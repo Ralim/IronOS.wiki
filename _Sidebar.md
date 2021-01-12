@@ -15,3 +15,7 @@ Soldering Irons
 
 * [Pinecil](Pinecil)
 * * [Firmware](Pinecil-Firmware)
+
+Other
+
+* [Installation/Flashing](Installation/Flashing)

@@ -18,4 +18,5 @@ Soldering Irons
 
 Other
 
-* [Installation/Flashing](Installation/Flashing)
+* [Installation/Flashing](Installation_Flashing)
+* [Mods](Mods)

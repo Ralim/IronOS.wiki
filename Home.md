@@ -14,7 +14,7 @@ Always more than open to ideas and pull requests to add features / improve thing
 
 | Feature | [TS100](TS100) | [TS80](TS80) | [TS80p](TS80p)| [Pinecil](Pinecil) |
 |---------|-------|------|-------|--------|
-| LiPo    | ✅     |      |       |    ?    |
-| QC 3.0  |       | ✅    | ✅     |   ?     |
-| PD      |       |      | ✅     |    ?    |
+| LiPo    | ✅     |      |       |    ✅    |
+| QC 3.0  |       | ✅    | ✅     |   ✅     |
+| PD      |       |      | ✅     |    ✅    |
 

@@ -1,4 +1,10 @@
-## Why new software for a soldering iron
+# IronOS firmware
+You can find the latest IronOS firmware [here](https://github.com/Ralim/IronOS/releases)  
+Make sure to select the correct model and language version.
+
+
+
+# Why new software for a soldering iron
 The original software for the iron worked really well, except that if you wanted to change most of the settings you had to connect it to a computer via USB and edit a text document. (This has been changed in the new 2.17 firmware)
 
 Most of the code for the system has been completely re-written for this implementation, attempting to move to hardware peripherals for all the IO rather than software driven events (as the minidso firmware does).
@@ -6,6 +12,7 @@ Most of the code for the system has been completely re-written for this implemen
 The firmware is considered stable, and should be great for everyday use (Lots of users already!).
 
 Always more than open to ideas and pull requests to add features / improve things.
+
 
 # Differences at a glance
 

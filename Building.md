@@ -14,12 +14,12 @@ To build IronOS firmware, there are quite a few different means to build this fi
 
 ## Using docker
 
-If your machine has docker installed, you can call the `scripts/deploy.sh build` script from the root of this repo to create a docker image, build the firmware, and output all the files in the `scripts/ci/artifacts` folder
+If your machine has docker installed, you can call ```scripts/deploy.sh build``` script from the root of this repo to create a docker image, build the firmware, and output all the files in the `scripts/ci/artifacts` folder
 
 
 ### Dev
 
-If you use the `scripts/deploy.sh` script, it will instead load you into the docker image, which is useful if you plan to run many builds to test ideas and don't want to wait for the spin up/down of the docker image.
+If you just call the ```scripts/deploy.sh``` script, it will instead load you into the docker image, which is useful if you plan to run many builds to test ideas and don't want to wait for the spin up/down of the docker image.
 
 
 ## Using STMCubeIDE

@@ -1,6 +1,6 @@
 [Home](https://github.com/Ralim/IronOS/wiki)
 
-Supported (or **w**ork-**i**n-**p**rogress) models
+Supported (or **w**ork-**i**n-**p**rogress) models:
 
 * [MiniWare DSO](https://miniware.com.cn/)
 * * [TS100](TS100)
@@ -15,4 +15,6 @@ Supported (or **w**ork-**i**n-**p**rogress) models
 
 * [Sequre](https://sequremall.com/)
 * * [S60](S60) (**WIP**)
+
+[Building instructions](Building)
 

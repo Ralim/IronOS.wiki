@@ -1,17 +1,17 @@
 [Home](https://github.com/Ralim/IronOS/wiki)
 
-Soldering Irons
+Supported models
 
-* [TS100](TS100)
-* * [Firmware](TS100-Firmware)
+* [MiniWare DSO](https://miniware.com.cn/)
+* * [TS100](TS100)
+* * [TS80](TS80)
+* * [TS80P](TS80P)
+* * [MHP30](MHP30)
 
-* [TS80P](TS80P)
-* * [Firmware](TS80P-Firmware)
-* * [Power Sources](TS80P-Power-Sources)
+* [PINE64](https://pine64.com)
+* * [Pinecil](Pinecil)
+* * [Pinecil2](Pinecil2)
 
-* [TS80](TS80)
-* * [Firmware](TS80-Firmware)
-* * [Power Sources](TS80-Power-Sources)
+* [Sequre](https://sequremall.com/)
+* * [S60](S60)
 
-* [Pinecil](Pinecil)
-* * [Firmware](Pinecil-Firmware)

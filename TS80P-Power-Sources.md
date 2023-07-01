@@ -1,1 +1,0 @@
-When selecting a power source, in order to be able to use the full 30W potential of the iron you need to select a PD device that supports 12V/3A

@@ -2,7 +2,7 @@
 
 (2023-July)  
 **THIS WIKI DOCUMENTATION IS GETTING OUT-OF-DATED and probably will be decommissioned soon!**  
-**THE MOST RECENT & UPDATED IronOS DOCUMENTATION IS NOW AVAILABLE [ONLINE HERE](https://ralim.github.io/IronOS)!!!**[^1]
+**THE MOST RECENT & UPDATED IronOS DOCUMENTATION IS NOW AVAILABLE [ONLINE HERE](https://ralim.github.io/IronOS)!!!** [^1]
 
 [^1]: It's statically generated based on [maintained markdown files](https://github.com/Ralim/IronOS/tree/dev/Documentation) inside of [original repository with source code](https://github.com/Ralim/IronOS).
 

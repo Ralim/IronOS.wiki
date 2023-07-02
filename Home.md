@@ -2,14 +2,14 @@
 
 (2023-July)  
 **THIS WIKI DOCUMENTATION IS GETTING OUT-OF-DATED and probably will be decommissioned soon!**  
-**THE MOST RECENT & UPDATED IronOS DOCUMENTATION IS NOW AVAILABLE [ONLINE HERE](https://ralim.github.io/IronOS)!!!**[^repo]
+**THE MOST RECENT & UPDATED IronOS DOCUMENTATION IS NOW AVAILABLE [ONLINE HERE](https://ralim.github.io/IronOS)!!!**[^1]
 
-[^repo]: It's statically generated based on [maintained markdown files](https://github.com/Ralim/IronOS/tree/dev/Documentation) inside of [original repository with source code](https://github.com/Ralim/IronOS).
+[^1]: It's statically generated based on [maintained markdown files](https://github.com/Ralim/IronOS/tree/dev/Documentation) inside of [original repository with source code](https://github.com/Ralim/IronOS).
 
 
 # IronOS firmware
 
-You can find the latest IronOS firmware [here](https://github.com/Ralim/IronOS/releases)  
+You can find the latest IronOS firmware [here](https://github.com/Ralim/IronOS/releases).  
 Make sure to select the correct model and language version.
 
 
